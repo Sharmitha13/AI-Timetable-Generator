@@ -1,0 +1,6 @@
+{
+  "name": "AI Timetable Generator",
+  "description": "Smart Academic Scheduling and Optimization System for educational institutions with constraint satisfaction, conflict detection, analytics, and Excel/PDF exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
